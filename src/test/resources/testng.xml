@@ -1,0 +1,10 @@
+<suite name="OrangeHRMSuite" parallel="null" thread-count="4">
+	<listeners>
+		<listener class-name="com.orangehrm.listeners.TestListener"></listener>
+	</listeners>
+	<test name="OrangeHRMTest">
+		<classes>
+			<class name="com.orangeHRM.test.ApiTest"></class> 
+		</classes>
+	</test>
+</suite>

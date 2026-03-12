@@ -1,0 +1,46 @@
+# --- Maven ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.restore
+release.properties
+dependency-reduced-pom.xml
+build.log
+.incremental/
+.polyglot.build.properties
+
+# --- Compiled Java files ---
+*.class
+*.jar
+*.war
+*.ear
+
+test-output/
+temp-testng.custom.res.html
+*.log
+# If you use ExtentReports or similar, ignore the output folder:
+# Reports/
+# screenshots/
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# --- Eclipse ---
+.settings/
+bin/
+.project
+.classpath
+.metadata/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secrets ---
+.env
